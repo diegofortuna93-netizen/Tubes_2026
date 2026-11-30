@@ -6,14 +6,27 @@
 #include <iostream>
 using namespace std;
 
+struct jadwal {
+    string idjadwal;
+    string namaMaskapai;
+    string tanggal;
+    string jamKeberangkatan;
+    string jamTiba;
+    int harga;
+    int kapasitas;
+};
+
+typedef jadwal info_child1;
 
 typedef struct elm_child1 *adr_child1;
 
 struct elm_child1 {
     info_child1 info;
+    adr_child1 next;
 };
 
 struct List_child1 {
+    adr_child1 first;
 };
 
 void create_list_child1(List_child1 &L);
